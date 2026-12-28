@@ -11,3 +11,6 @@ Something wrong, or a question? [Write to us here](https://github.com/kenzykhoa6
 
 ## Privacy
 Candlemoth collects no data. [Read the privacy policy](PRIVACY.md).
+
+## Free software
+Candlemoth is made with the Godot Engine. [See the licenses](LICENSES.md).
